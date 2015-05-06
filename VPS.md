@@ -1,0 +1,1 @@
+To deploy on a VPS:
