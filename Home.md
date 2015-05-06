@@ -1,4 +1,5 @@
 This wiki contains additional information about Camel.
 
 **Deployment**
-[[Deploying on Heroku]|heroku]]
+
+[[Deploying on Heroku|Heroku]]
